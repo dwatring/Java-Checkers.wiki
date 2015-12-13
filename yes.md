@@ -1,11 +1,11 @@
 ## main
-`public static  
-s  
-
-s  
-s  
-ss  
-s`
+`yes  `
+`yes  `
+`yes  `
+`yes  `
+`yes  `
+`yes  `
+`yes  `
 ## update
 ## gameOver
 ## window
