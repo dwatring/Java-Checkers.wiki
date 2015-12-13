@@ -1,16 +1,12 @@
 ## main
 `public static
-s
+s  
+
 s
 s
 ss
 s
 `
-s
-s
-s
-s
-s
 ## update
 ## gameOver
 ## window
