@@ -31,5 +31,5 @@
 		else
 			return row+2;
 	}
-Parameters: 2 row,col locations
+Parameters: 2 row,col locations  
 If a piece exists at row,col and an opponent piece is located at row2,col2, this method returns the row of the jump.
