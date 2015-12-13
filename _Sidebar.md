@@ -1,3 +1,3 @@
 # [Home](yes)
-## [Methods](https://github.com/dwatring/Java-Checkers/wiki/yes#getjumprow)
-## [Class Variables](yes)
+## [Methods](https://github.com/dwatring/Java-Checkers/wiki/Method-Listing)
+## [Class Variables](https://github.com/dwatring/Java-Checkers/wiki/Class-Variable-Listing)
