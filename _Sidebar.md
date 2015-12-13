@@ -1,2 +1,2 @@
 # Methods
-## [InitializeBoard](yes)
+#### [InitializeBoard](yes)
