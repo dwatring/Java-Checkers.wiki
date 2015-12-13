@@ -1,7 +1,3 @@
 # [Home](yes)
-## [Methods](yes)
+## [Methods](https://github.com/dwatring/Java-Checkers/wiki/yes#getjumprow)
 ## [Class Variables](yes)
-### [InitializeBoard](yes)
-### [InitializeBoard](yes)
-### [InitializeBoard](yes)
-### [InitializeBoard](yes)
