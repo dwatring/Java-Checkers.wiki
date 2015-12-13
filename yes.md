@@ -12,7 +12,7 @@
 ### [removePiece](yes)
 ### [getAvailablePlays](yes)
 ### [getUp](yes)
-### getDown
+# getDown
 ### [checkTeamPiece](yes)
 ### [canJump](yes)
 ### [getJumpCol](yes)
