@@ -5,8 +5,7 @@ s
 s  
 s  
 ss  
-s  
-`
+s`
 ## update
 ## gameOver
 ## window
