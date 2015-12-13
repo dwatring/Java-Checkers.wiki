@@ -1,4 +1,10 @@
 ## main
+`public static`
+s
+s
+s
+s
+s
 ## update
 ## gameOver
 ## window
