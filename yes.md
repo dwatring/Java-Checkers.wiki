@@ -1,11 +1,5 @@
 ## main
-`yes  `
-`yes  `
-`yes  `
-`yes  `
-`yes  `
-`yes  `
-`yes  `
+
 ## update
 ## gameOver
 ## window
@@ -24,3 +18,18 @@
 ## canJump
 ## getJumpCol
 ## getJumpRow
+`		int toRow = 0;
+		if(col > col2 && row > row2 && gameData[row-2][col-2] == 0){
+			toRow = row-2;
+		}
+		if(col > col2 && row < row2 && gameData[row+2][col-2] == 0){
+			toRow = row+2;
+		}
+		if(col < col2 && row > row2 && gameData[row-2][col+2] == 0){
+			toRow = row-2;
+		}
+		if(col < col2 && row < row2 && gameData[row+2][col+2] == 0){
+			toRow = row+2;
+		}
+		return toRow;
+	}`
