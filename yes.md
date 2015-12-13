@@ -1,11 +1,11 @@
 ## main
-`public static
+`public static  
 s  
 
-s
-s
-ss
-s
+s  
+s  
+ss  
+s  
 `
 ## update
 ## gameOver
