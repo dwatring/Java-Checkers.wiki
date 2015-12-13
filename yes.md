@@ -19,18 +19,16 @@
 ## getJumpCol
 ## getJumpRow	
 	public int getJumpRow(int row, int col, int row2, int col2){
-		int toRow = 0;
 		if(col > col2 && row > row2 && gameData[row-2][col-2] == 0){
-			toRow = row-2;
+			return row-2;
 		}
-		if(col > col2 && row < row2 && gameData[row+2][col-2] == 0){
-			toRow = row+2;
+		else if(col > col2 && row < row2 && gameData[row+2][col-2] == 0){
+			return row+2;
 		}
-		if(col < col2 && row > row2 && gameData[row-2][col+2] == 0){
-			toRow = row-2;
+		else if(col < col2 && row > row2 && gameData[row-2][col+2] == 0){
+			return row-2;
 		}
-		if(col < col2 && row < row2 && gameData[row+2][col+2] == 0){
-			toRow = row+2;
-		}
-		return toRow;
+		else
+			return row+2;
 	}
+If a piece exists at row,col and an opponent piece is located at row2,col2, this method returns the row of the jump.
